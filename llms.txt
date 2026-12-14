@@ -1,0 +1,29 @@
+# Sopharmis
+
+> Sopharmis Medical Solutions FlexCo aus Villach (Österreich) entwickelt einen Medikamentenspender für daheim. Er erinnert an jede Einnahme und gibt genau die Tabletten aus, die gerade dran sind. Auf Wunsch bekommen Angehörige eine Nachricht aufs Handy. Das Gerät ist in Entwicklung und noch nicht erhältlich.
+
+Viele Angehörige sortieren jede Woche am Küchentisch die Tabletten ihrer Eltern in Wochenboxen und rufen täglich an, um nachzufragen, ob alles genommen wurde. Der Medikamentenspender von Sopharmis soll ihnen diese Arbeit abnehmen. Angehörige oder eine Pflegekraft füllen die Tabletten alle zwei Wochen ein, das dauert ein paar Minuten. Zur Einnahmezeit leuchtet das Gerät auf. Auf Knopfdruck gibt es die richtige Dosis in den eigenen Becher, und die Entnahme wird festgehalten, damit Angehörige oder die Pflege sehen können, ob die Einnahme erfolgt ist. Werden die Tabletten nicht abgeholt, startet das Gerät nach einer Weile einen Wecker und gibt auf Wunsch einer Vertrauensperson Bescheid, zum Beispiel jemandem aus der Familie oder dem mobilen Dienst. Wer die Tabletten nimmt, braucht dafür weder Handy noch App.
+
+Das Gerät ist für Menschen gedacht, die daheim regelmäßig Tabletten nehmen, für ihre Angehörigen und für Pflegekräfte. Es nimmt feste Arzneiformen auf: Tabletten, Kapseln und Dragees. Tropfen, Säfte, Spritzen und Salben bleiben wie bisher.
+
+Stand: Kaufen kann man das Gerät noch nicht. 2027 ist die Erprobung gemeinsam mit Pflegeorganisationen in Österreich geplant, der Marktstart ab Mitte 2028 in Österreich. Das Gerät ist weder zugelassen noch erhältlich, die Bilder zeigen Renderings einer Designstudie.
+
+## Website
+
+- [Startseite](https://sopharmis.com/): Was das Gerät übernimmt, wer dahinter steht, wo wir stehen, häufige Fragen und Kontaktformular.
+- [Impressum](https://sopharmis.com/impressum): Firmendaten laut Firmenbuch und GISA, Hinweise zu den Bildern.
+- [Datenschutz](https://sopharmis.com/datenschutz): Die Website setzt keine Cookies und keine Analyse ein.
+- [Vollständiger Inhalt als Text](https://sopharmis.com/llms-full.txt): Die Inhalte der Website zusammengefasst in einer Datei.
+
+## Team
+
+- [Wer dahinter steht](https://sopharmis.com/#team): Bernd Gutschi, Anna Weissenbacher und Florian Dorighi haben Sopharmis 2026 in Villach gegründet.
+
+## Kontakt
+
+- [E-Mail an info@sopharmis.com](mailto:info@sopharmis.com): Schreiben Sie uns, wenn Sie Fragen oder Feedback haben oder das Gerät in der Erprobung ausprobieren möchten, zu Hause oder in Ihrer Pflegeorganisation.
+- [Kontaktformular](https://sopharmis.com/#kontakt): Das Formular steht auf der Startseite.
+
+## Unternehmen
+
+- [Impressum](https://sopharmis.com/impressum): Sopharmis Medical Solutions FlexCo, Hermann-Findenegg Weg 7, 9500 Villach, Österreich. FN 690473 b, Landesgericht Klagenfurt.

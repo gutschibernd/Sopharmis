@@ -1,0 +1,110 @@
+# Sopharmis – Medikamentenspender für daheim
+
+> Sopharmis Medical Solutions FlexCo aus Villach (Österreich) entwickelt einen Medikamentenspender für daheim. Er erinnert an jede Einnahme und gibt genau die Tabletten aus, die gerade dran sind. Auf Wunsch bekommen Angehörige eine Nachricht aufs Handy. Das Gerät ist in Entwicklung und noch nicht erhältlich.
+
+Diese Datei fasst die Inhalte von https://sopharmis.com zusammen und ergänzt, wie der Alltag mit dem Gerät abläuft. Stand: Dezember 2026.
+
+## Für wen ist das gedacht?
+
+Der Medikamentenspender ist für Menschen gedacht, die daheim regelmäßig Tabletten nehmen, und für die Angehörigen und Pflegekräfte, die sich darum kümmern. Typisch sind diese Situationen:
+
+- Sie sortieren jede Woche am Küchentisch die Tabletten Ihrer Eltern in Wochenboxen. Mit dem Gerät fällt das weg: Die Tabletten werden alle zwei Wochen eingefüllt, und das dauert nur ein paar Minuten.
+- Sie machen sich Sorgen, ob Ihre Mutter oder Ihr Vater die Medikamente wirklich genommen hat, und rufen deshalb jeden Tag an. Mit dem Gerät können Sie eine Nachricht aufs Handy bekommen, sobald die Tabletten abgeholt wurden. Bleibt eine Einnahme aus, erinnert das Gerät und gibt auf Wunsch Ihnen oder dem mobilen Dienst Bescheid.
+- Ihre Eltern nehmen mehrere Medikamente zu verschiedenen Zeiten am Tag. Zu jeder Einnahmezeit leuchtet das Gerät auf und gibt auf Knopfdruck genau die verordneten Tabletten aus.
+- Ihre Eltern leben zu zweit. Dann teilen sie sich ein Gerät, und jeder hat seinen eigenen Becher.
+
+Wer die Tabletten nimmt, braucht weder Handy noch App. Ob das Gerät für Menschen mit Demenz geeignet ist, hängt vom Einzelfall ab und wird in der Erprobung untersucht.
+
+## So läuft es im Alltag
+
+Angehörige oder eine Pflegekraft scannen die Packung und füllen die Tabletten ein. Das ist alle zwei Wochen nötig und dauert ein paar Minuten. Zur Einnahmezeit leuchtet das Gerät auf. Auf Knopfdruck gibt es die richtige Dosis in den eigenen Becher, und die Entnahme wird festgehalten, damit Angehörige oder die Pflege sehen können, ob die Einnahme erfolgt ist. Werden die Tabletten nicht abgeholt, startet das Gerät nach einer Weile einen Wecker und benachrichtigt, wenn das eingerichtet ist, Angehörige oder die Pflege. Auch wenn Tabletten nachgefüllt werden müssen, gibt das Gerät Bescheid.
+
+## Startseite
+
+Sopharmis. Ein Medikamentenspender für daheim. Er erinnert an jede Einnahme und gibt genau die Tabletten aus, die gerade dran sind.
+
+### Was das Gerät übernimmt
+
+**Sortieren.** Die Tabletten werden einfach ins Gerät eingeworfen, das Sortieren in Wochenboxen fällt weg. Steht eine Einnahme an, zeigt das Gerät das an. Sie drücken den Knopf, und das Gerät gibt die richtige Dosis in den Becher.
+
+**Erinnerung.** Zur Einnahmezeit leuchtet das Gerät auf. Werden die Tabletten nicht abgeholt, startet es nach einer Weile einen Wecker. Und wenn Sie das möchten, gibt es zusätzlich einer Vertrauensperson Bescheid.
+
+**Ohne Handy, auf Wunsch mit.** Wer das Gerät benutzt, braucht kein Handy und keine App. Angehörige können es aber mit ihrem Handy verbinden. Dann bekommen sie eine Nachricht, sobald die Tabletten abgeholt wurden, und müssen nicht jeden Tag anrufen, um nachzufragen.
+
+**Ein Gerät für zwei.** Leben Ihre Eltern zu zweit, teilen sie sich ein Gerät, und jeder hat seinen eigenen Becher. Nachgefüllt wird alle zwei Wochen, das dauert nur ein paar Minuten.
+
+Die Bilder des Geräts auf der Website sind Renderings einer Designstudie. So soll das Gerät einmal aussehen, wir arbeiten noch daran.
+
+### Wer dahinter steht
+
+Wir sind zu dritt und haben Sopharmis 2026 in Villach gegründet. Die Idee kommt aus der eigenen Familie: Jeder von uns hat schon am Küchentisch Tabletten in Wochenboxen sortiert und sich gefragt, ob das nicht einfacher gehen könnte.
+
+- **Bernd Gutschi**, Geschäftsführer, Technik. Hat Mechatronik am KIT in Karlsruhe studiert und danach in den USA in Forschung und Entwicklung gearbeitet. Bei uns leitet er die Entwicklung des Geräts.
+- **Anna Weissenbacher**, Finanzen und Förderungen. Hat Betriebswirtschaft studiert und arbeitet an einem Forschungsinstitut im Pharmabereich. Bei uns ist sie für die Finanzen und die Förderungen verantwortlich.
+- **Florian Dorighi**, Geschäftsführer, Organisation. Hat Biomedical Engineering an der TU Graz studiert, bei Infineon gearbeitet und mit TDK ein Entwicklungsprojekt umgesetzt. Bei uns sorgt er dafür, dass wir das Gerät für die Menschen entwickeln, die es später auch benutzen.
+
+### Wo wir stehen
+
+Kaufen kann man das Gerät noch nicht. Wir arbeiten an den ersten Geräten für die Erprobung und rechnen damit, dass es ab Mitte 2028 in Österreich erhältlich ist. Wenn Sie es vorher ausprobieren möchten, zu Hause oder in Ihrer Pflegeorganisation, schreiben Sie uns gerne.
+
+- **2027, Erprobung:** gemeinsam mit Pflegeorganisationen in Österreich.
+- **2028, Marktstart:** geplant ab Mitte des Jahres in Österreich.
+
+### Was uns oft gefragt wird
+
+**Welche Medikamente passen ins Gerät?**
+Alles, was fest ist: Tabletten, Kapseln und Dragees, so wie sie in der Packung sind. Tropfen, Säfte, Spritzen und Salben kann das Gerät nicht übernehmen, die bleiben wie bisher.
+
+**Wer füllt das Gerät nach?**
+Jemand aus der Familie oder die Pflegekraft, alle zwei Wochen. Das ist in ein paar Minuten erledigt, und man muss dafür nichts Technisches können.
+
+**Was passiert, wenn eine Einnahme vergessen wird?**
+Zur Einnahmezeit leuchtet das Gerät auf. Werden die Tabletten nicht abgeholt, startet es nach einer Weile einen Wecker. Wenn Sie das eingerichtet haben, bekommt außerdem eine Vertrauensperson eine Nachricht, zum Beispiel jemand aus der Familie oder der mobile Dienst.
+
+**Kommt man im Notfall selbst an die Medikamente?**
+Ja. Es gibt einen eigenen Zugang zum Medikamentenlager, falls einmal etwas außer der Reihe gebraucht wird.
+
+**Braucht man ein Smartphone, um das Gerät zu benutzen?**
+Nein. Wer die Tabletten nimmt, braucht weder Handy noch App, alles läuft direkt am Gerät. Ein Handy brauchen nur Angehörige, die eine Nachricht bekommen möchten, wenn die Tabletten abgeholt wurden.
+
+**Ist das Gerät für Menschen mit Demenz geeignet?**
+Daran arbeiten wir gemeinsam mit der Selbsthilfegruppe Demenz Klagenfurt. Ehrlich gesagt hängt das sehr vom Einzelfall ab, und genau das wollen wir in der Erprobung herausfinden.
+
+### Schreiben Sie uns
+
+Ob Sie sich um Ihre Eltern kümmern oder in der Pflege arbeiten: Wir freuen uns über Ihre Fragen und Ihr Feedback. Und wenn Sie das Gerät ausprobieren möchten, schreiben Sie uns gerne.
+
+Das Kontaktformular steht auf https://sopharmis.com/#kontakt. Sie können auch direkt an info@sopharmis.com schreiben. Bitte schreiben Sie uns nichts zu Diagnosen oder Medikamenten.
+
+## Impressum
+
+Quelle: https://sopharmis.com/impressum. Angaben laut Firmenbuchauszug vom 18. Oktober 2026 und GISA-Auszug vom 28. Oktober 2026.
+
+- **Firma:** Sopharmis Medical Solutions FlexCo
+- **Rechtsform:** Flexible Kapitalgesellschaft (FlexCo)
+- **Sitz:** Villach
+- **Geschäftsanschrift:** Hermann-Findenegg Weg 7, 9500 Villach, Österreich
+- **E-Mail:** info@sopharmis.com
+- **Firmenbuchnummer:** FN 690473 b
+- **Firmenbuchgericht:** Landesgericht Klagenfurt
+- **EUID:** ATBRA.690473-000
+- **Unternehmensgegenstand:** Verkauf, Entwicklung und Forschung von Medizinprodukten und mechatronischen Produkten
+- **Geschäftsführung:** Bernd Gutschi, Florian Dorighi
+- **Gewerbe:** Mechatroniker für Medizingerätetechnik (reglementiertes Gewerbe), GISA-Zahl 40293301, Gewerbebehörde Magistrat der Stadt Villach
+- **Gewerberechtliche Geschäftsführung:** Florian Gabriel Dorighi, BSc
+- **Kammer:** Mitglied der Wirtschaftskammer Kärnten, Sparte Gewerbe und Handwerk
+
+Das Gerät, um das es auf dieser Website geht, ist ein Medizinprodukt, an dem wir noch arbeiten. Es ist weder zugelassen noch erhältlich. Die Bilder des Geräts sind Renderings einer Designstudie und zeigen nicht das fertige Produkt. Das Küchenbild auf der Startseite wurde mit Hilfe von KI erstellt. Was auf der Website steht, soll über unser Unternehmen informieren und ersetzt kein Gespräch mit Ärztin, Arzt oder Apotheke. Über die Website verkaufen wir nichts.
+
+## Datenschutz
+
+Quelle: https://sopharmis.com/datenschutz.
+
+Die Website setzt keine Cookies, speichert nichts im Browser und verwendet keine Analyse-, Tracking- oder Werbedienste. Schriften, Bilder und Skripte werden direkt von der Website ausgeliefert. Ausgeliefert wird die Website über Cloudflare. Nachrichten aus dem Kontaktformular werden über den Formulardienst FormSubmit als E-Mail an info@sopharmis.com zugestellt. Verantwortlich ist die Sopharmis Medical Solutions FlexCo, Hermann-Findenegg Weg 7, 9500 Villach, Österreich.
+
+## Links
+
+- [Startseite](https://sopharmis.com/)
+- [Impressum](https://sopharmis.com/impressum)
+- [Datenschutz](https://sopharmis.com/datenschutz)
+- [Kurzfassung für KI-Systeme](https://sopharmis.com/llms.txt)
