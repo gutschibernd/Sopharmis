@@ -43,7 +43,7 @@ Zur Einnahmezeit leuchtet das Gerät auf. Auf Knopfdruck fällt die Dosis in den
 
 ### Was das Gerät übernimmt
 
-**Sortieren.** Die Tabletten werden einfach ins Gerät eingeworfen, das Sortieren in Wochenboxen fällt weg. Steht eine Einnahme an, zeigt das Gerät das an. Sie drücken den Knopf, und das Gerät gibt die richtige Dosis in den Becher.
+**Sortieren.** Die Tabletten werden ins Gerät eingefüllt, jede Sorte in ihr eigenes Fach, und das Sortieren in Wochenboxen fällt weg. Steht eine Einnahme an, zeigt das Gerät das an. Sie drücken den Knopf, und das Gerät gibt die richtige Dosis in den Becher.
 
 **Erinnerung.** Zur Einnahmezeit leuchtet das Gerät auf. Werden die Tabletten nicht abgeholt, startet es nach einer Weile einen Wecker. Und wenn Sie das möchten, gibt es zusätzlich einer Vertrauensperson Bescheid.
 
