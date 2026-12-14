@@ -33,7 +33,7 @@ Sopharmis. Ein Medikamentenspender für daheim. Er erinnert an jede Einnahme und
 
 **Ein Gerät für zwei.** Leben Ihre Eltern zu zweit, teilen sie sich ein Gerät, und jeder hat seinen eigenen Becher. Nachgefüllt wird alle zwei Wochen, das dauert nur ein paar Minuten.
 
-Die Bilder des Geräts auf der Website sind Renderings einer Designstudie. So soll das Gerät einmal aussehen, wir arbeiten noch daran.
+Die Bilder des Geräts auf der Website sind Renderings einer Designstudie.
 
 ### Wer dahinter steht
 
