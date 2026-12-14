@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Suchmaschinen und KI-Suchen ausdrücklich erlaubt
 User-agent: GPTBot
@@ -20,5 +21,6 @@ User-agent: meta-externalagent
 User-agent: MistralAI-User
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /api/
 
 Sitemap: https://sopharmis.com/sitemap.xml

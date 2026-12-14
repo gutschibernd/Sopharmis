@@ -104,6 +104,8 @@ Ob Sie sich um Ihre Eltern kümmern oder in der Pflege arbeiten: Wir freuen uns 
 
 Das Kontaktformular steht auf https://sopharmis.com/#kontakt. Sie können auch direkt an info@sopharmis.com schreiben. Bitte schreiben Sie uns nichts zu Diagnosen oder Medikamenten.
 
+Auf https://sopharmis.com/#stand kann man sich mit seiner E-Mail-Adresse für den Newsletter anmelden. Er kommt nur ein paar Mal im Jahr, wenn es bei der Entwicklung des Geräts einen Schritt weitergeht. Abmelden kann man sich jederzeit über den Link in jeder E-Mail oder auf https://sopharmis.com/newsletter/abmelden.
+
 ## Impressum
 
 Quelle: https://sopharmis.com/impressum. Angaben laut Firmenbuchauszug vom 18. Oktober 2026 und GISA-Auszug vom 28. Oktober 2026.
@@ -128,7 +130,7 @@ Das Gerät, um das es auf dieser Website geht, ist ein Medizinprodukt, an dem wi
 
 Quelle: https://sopharmis.com/datenschutz.
 
-Die Website setzt keine Cookies, speichert nichts im Browser und verwendet keine Analyse-, Tracking- oder Werbedienste. Schriften, Bilder und Skripte werden direkt von der Website ausgeliefert. Ausgeliefert wird die Website über Cloudflare. Nachrichten aus dem Kontaktformular werden über den Formulardienst FormSubmit als E-Mail an info@sopharmis.com zugestellt. Verantwortlich ist die Sopharmis Medical Solutions FlexCo, Hermann-Findenegg Weg 7, 9500 Villach, Österreich.
+Die Website setzt keine Cookies, speichert nichts im Browser und verwendet keine Analyse-, Tracking- oder Werbedienste. Schriften, Bilder und Skripte werden direkt von der Website ausgeliefert. Ausgeliefert wird die Website über Cloudflare. Nachrichten aus dem Kontaktformular werden über den Formulardienst FormSubmit als E-Mail an info@sopharmis.com zugestellt. Für den Newsletter gilt Double-Opt-in: Nach der Anmeldung kommt eine E-Mail mit einem Link, der 7 Tage gilt; wer nicht bestätigt, dessen Adresse wird danach wieder gelöscht. Gespeichert werden nur die E-Mail-Adresse, die Zeitpunkte der Anmeldung, der Bestätigung und der letzten Bestätigungsmail sowie ein zufälliger Code für die Links zum Bestätigen und Abmelden, kein Name und keine IP-Adresse. Die Liste liegt in einer Datenbank im eigenen Cloudflare-Konto, verschickt wird aus dem E-Mail-Postfach bei der Proton AG in der Schweiz. Die E-Mails enthalten keine Zählpixel. Rechtsgrundlage ist die Einwilligung, die man jederzeit widerrufen kann. Verantwortlich ist die Sopharmis Medical Solutions FlexCo, Hermann-Findenegg Weg 7, 9500 Villach, Österreich.
 
 ## Links
 
