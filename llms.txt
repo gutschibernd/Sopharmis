@@ -1,10 +1,10 @@
 # Sopharmis
 
-> Sopharmis Medical Solutions FlexCo aus Villach (Österreich) entwickelt einen Medikamentenspender für daheim. Er erinnert an jede Einnahme und gibt genau die Tabletten aus, die gerade dran sind. Auf Wunsch bekommen Angehörige eine Nachricht aufs Handy. Das Gerät ist in Entwicklung und noch nicht erhältlich.
+> Sopharmis Medical Solutions FlexCo aus Villach (Österreich) entwickelt einen automatischen Medikamentenspender für daheim. Er erinnert an jede Einnahme und gibt genau die Tabletten aus, die gerade dran sind. Auf Wunsch bekommen Angehörige eine Nachricht aufs Handy. Das Gerät ist in Entwicklung und noch nicht erhältlich.
 
 Viele Angehörige sortieren jede Woche am Küchentisch die Tabletten ihrer Eltern in Wochenboxen und rufen täglich an, um nachzufragen, ob alles genommen wurde. Der Medikamentenspender von Sopharmis soll ihnen diese Arbeit abnehmen. Angehörige oder eine Pflegekraft füllen die Tabletten alle zwei Wochen ein, das dauert ein paar Minuten. Zur Einnahmezeit leuchtet das Gerät auf. Auf Knopfdruck gibt es die richtige Dosis in den eigenen Becher, und die Entnahme wird festgehalten, damit Angehörige oder die Pflege sehen können, ob die Einnahme erfolgt ist. Werden die Tabletten nicht abgeholt, startet das Gerät nach einer Weile einen Wecker und gibt auf Wunsch einer Vertrauensperson Bescheid, zum Beispiel jemandem aus der Familie oder dem mobilen Dienst. Wer die Tabletten nimmt, braucht dafür weder Handy noch App.
 
-Das Gerät ist für Menschen gedacht, die daheim regelmäßig Tabletten nehmen, für ihre Angehörigen und für Pflegekräfte. Es nimmt feste Arzneiformen auf: Tabletten, Kapseln und Dragees. Tropfen, Säfte, Spritzen und Salben bleiben wie bisher.
+Das Gerät ist für Menschen gedacht, die daheim regelmäßig Tabletten nehmen, für ihre Angehörigen und für Pflegekräfte. Es nimmt feste Arzneiformen auf: Tabletten, Kapseln und Dragees. Tropfen, Säfte, Spritzen und Salben bleiben wie bisher. Andere Bezeichnungen für ein solches Gerät sind automatischer Tablettenspender, Tablettendispenser, Pillenspender oder Medikamentendosierer mit Erinnerung.
 
 Stand: Kaufen kann man das Gerät noch nicht. 2027 ist die Erprobung gemeinsam mit Pflegeorganisationen in Österreich geplant, der Marktstart ab Mitte 2028 in Österreich. Das Gerät ist weder zugelassen noch erhältlich, die Bilder zeigen Renderings einer Designstudie.
 
