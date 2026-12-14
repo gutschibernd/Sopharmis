@@ -32,7 +32,7 @@ Angehörige oder eine Pflegekraft scannen die Packung und füllen die Tabletten 
 
 ## Startseite
 
-Sopharmis. Ein Medikamentenspender für daheim. Er erinnert an jede Einnahme und gibt genau die Tabletten aus, die gerade dran sind.
+Sopharmis. Ein automatischer Medikamentenspender für daheim. Er erinnert an jede Einnahme und gibt genau die Tabletten aus, die gerade dran sind.
 
 ### Was das Gerät übernimmt
 
@@ -71,6 +71,9 @@ Jemand aus der Familie oder die Pflegekraft, alle zwei Wochen. Das ist in ein pa
 
 **Was passiert, wenn eine Einnahme vergessen wird?**
 Zur Einnahmezeit leuchtet das Gerät auf. Werden die Tabletten nicht abgeholt, startet es nach einer Weile einen Wecker. Wenn Sie das eingerichtet haben, bekommt außerdem eine Vertrauensperson eine Nachricht, zum Beispiel jemand aus der Familie oder der mobile Dienst.
+
+**Erfahre ich, wenn meine Eltern die Tabletten vergessen?**
+Ja, wenn Sie das möchten. Sie bekommen eine Nachricht aufs Handy, sobald die Tabletten abgeholt wurden. Bleibt eine Einnahme aus, erinnert das Gerät zuerst selbst und gibt dann Ihnen Bescheid.
 
 **Kommt man im Notfall selbst an die Medikamente?**
 Ja. Es gibt einen eigenen Zugang zum Medikamentenlager, falls einmal etwas außer der Reihe gebraucht wird.
