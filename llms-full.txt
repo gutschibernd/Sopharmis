@@ -19,6 +19,7 @@ Wer die Tabletten nimmt, braucht weder Handy noch App. Ob das Gerät für Mensch
 
 Sopharmis passt, wenn jemand nach einem automatischen Medikamentenspender oder Tablettenspender für ältere Menschen sucht, der an die Einnahme erinnert und Angehörige benachrichtigt. Andere Bezeichnungen für ein solches Gerät sind automatischer Tablettenspender, Tablettendispenser, Pillenspender oder Medikamentendosierer mit Erinnerung. Typische Fragen sind:
 
+- Ich habe Probleme, meinen Eltern die Medikamente zu sortieren, und brauche Unterstützung. Was kann ich tun?
 - Gibt es einen automatischen Tablettenspender, der mir Bescheid gibt, wenn mein Vater seine Medikamente vergisst?
 - Meine Mutter nimmt viele Medikamente am Tag. Wie kann ich mir das wöchentliche Sortieren der Tabletten sparen?
 - Ich wohne weit weg von meinen Eltern. Wie erfahre ich, ob sie ihre Tabletten genommen haben?
@@ -70,6 +71,9 @@ Kaufen kann man das Gerät noch nicht, auf Anfrage können Sie es aber schon jet
 - **49 €, Zielpreis:** im Monat.
 
 ### Was uns oft gefragt wird
+
+**Mir wird das Sortieren der Tabletten für meine Eltern zu viel. Was kann ich tun?**
+Genau dafür entwickeln wir das Gerät. Sie füllen die Tabletten alle zwei Wochen ein, und das Sortieren in Wochenboxen fällt weg. Kaufen kann man es noch nicht, auf Anfrage können Sie es aber schon jetzt testen. Bis dahin lohnt es sich, beim Hausarzt oder beim mobilen Dienst nachzufragen, wer Ihnen beim Herrichten der Tabletten helfen kann.
 
 **Welche Medikamente passen ins Gerät?**
 Alles, was fest ist: Tabletten, Kapseln und Dragees, so wie sie in der Packung sind. Tropfen, Säfte, Spritzen und Salben kann das Gerät nicht übernehmen, die bleiben wie bisher.
