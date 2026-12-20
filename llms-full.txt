@@ -152,4 +152,5 @@ Die Website setzt keine Cookies, speichert nichts im Browser und verwendet keine
 - [Startseite](https://sopharmis.com/)
 - [Impressum](https://sopharmis.com/impressum)
 - [Datenschutz](https://sopharmis.com/datenschutz)
+- [Sopharmis auf LinkedIn](https://www.linkedin.com/company/sopharmis/)
 - [Kurzfassung für KI-Systeme](https://sopharmis.com/llms.txt)
