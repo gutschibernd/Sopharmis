@@ -338,7 +338,7 @@ function siteUrl(env) {
   console.error(`Newsletter: SITE_URL ist ung\xFCltig, verwende ${STANDARD_SITE_URL}`);
   return STANDARD_SITE_URL;
 }
-var statusFuer = { ungueltig: 400, zu_viele: 429, server: 500 };
+var statusFuer = { ungueltig: 400, pruefung: 403, zu_viele: 429, server: 500 };
 var MAX_BODY = 8 * 1024;
 var apiHeader = {
   "Cache-Control": "no-store",
@@ -447,6 +447,35 @@ async function felderLesen(request) {
   }
 }
 
+// worker/turnstile.ts
+var PRUEFADRESSE = "https://challenges.cloudflare.com/turnstile/v0/siteverify";
+async function turnstilePruefen(env, token) {
+  const secret = (env.TURNSTILE_SECRET || "").trim();
+  if (!secret) {
+    console.error("Newsletter: TURNSTILE_SECRET fehlt, Anmeldung abgelehnt");
+    return "server";
+  }
+  if (!token || token.length > 2048) return "pruefung";
+  try {
+    const antwort = await fetch(PRUEFADRESSE, {
+      method: "POST",
+      body: new URLSearchParams({ secret, response: token }),
+      signal: AbortSignal.timeout(8e3)
+    });
+    const daten = await antwort.json();
+    if (daten.success === true) return "ok";
+    const codes = daten["error-codes"] ?? [];
+    if (codes.some((c) => c.endsWith("-input-secret") || c === "internal-error")) {
+      console.error("Newsletter: Turnstile meldet " + codes.join(", "));
+      return "server";
+    }
+    return "pruefung";
+  } catch (e) {
+    console.error("Newsletter: Turnstile nicht erreichbar", e);
+    return "server";
+  }
+}
+
 // worker/newsletter.ts
 var MAILS_PRO_STUNDE = 40;
 var SPERRE_MS = 15 * 60 * 1e3;
@@ -495,6 +524,8 @@ async function anmelden(request, env) {
     console.error("Newsletter: " + (!env.DB ? "Bindung DB fehlt" : "kein Mailversand eingerichtet"));
     return fehler(request, "server");
   }
+  const pruefung = await turnstilePruefen(env, felder["cf-turnstile-response"]);
+  if (pruefung !== "ok") return fehler(request, pruefung);
   const db = env.DB;
   const jetzt = (/* @__PURE__ */ new Date()).toISOString();
   const zaehler = await db.prepare("SELECT COUNT(*) AS n FROM bestaetigungsmails WHERE gesendet_am >= ?").bind(vor(STUNDE_MS)).first();
